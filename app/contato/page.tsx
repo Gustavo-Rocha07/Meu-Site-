@@ -1,11 +1,10 @@
-import { Clock, Instagram, Mail, MapPin, Navigation, Phone } from 'lucide-react';
+import { Clock, Instagram, MapPin, Navigation, Phone } from 'lucide-react';
 import PageShell from '@/components/PageShell';
 import Breadcrumb from '@/components/Breadcrumb';
 import Unidades from '@/components/Unidades';
 import WhatsAppIcon from '@/components/WhatsAppIcon';
 import {
   CRO,
-  EMAIL,
   HORARIO,
   INSTAGRAM,
   NOME_CLINICA,
@@ -41,7 +40,6 @@ const canais: Canal[] = [
   })),
   { icone: Phone, rotulo: 'Telefone e WhatsApp', valor: TELEFONE_EXIBICAO, href: `tel:${TELEFONE}` },
   { icone: Clock, rotulo: 'Horário', valor: HORARIO },
-  { icone: Mail, rotulo: 'E-mail', valor: EMAIL, href: `mailto:${EMAIL}` },
   { icone: Instagram, rotulo: 'Instagram', valor: '@dra.michele_', href: INSTAGRAM, externo: true },
 ];
 

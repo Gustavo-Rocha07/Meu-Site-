@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import {
   CIDADES_ATENDIDAS,
   CRO,
-  EMAIL,
   INSTAGRAM,
   NOME,
   NOME_CLINICA,
@@ -75,7 +74,6 @@ export const schemaClinica = UNIDADES.map((u, i) => ({
   image: [`${SITE_URL}/og-image.png`, `${SITE_URL}/img/img-dra.jpeg`],
   logo: `${SITE_URL}/icon.png`,
   telephone: TELEFONE,
-  email: EMAIL,
   priceRange: '$$',
   address: {
     '@type': 'PostalAddress',

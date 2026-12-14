@@ -1,6 +1,6 @@
 import PageShell from '@/components/PageShell';
 import Breadcrumb from '@/components/Breadcrumb';
-import { EMAIL, NOME_CLINICA, TELEFONE_EXIBICAO, UNIDADES } from '@/lib/contato';
+import { NOME_CLINICA, TELEFONE_EXIBICAO, UNIDADES } from '@/lib/contato';
 import { metadataPagina } from '@/lib/seo';
 
 export const metadata = metadataPagina({
@@ -10,13 +10,13 @@ export const metadata = metadataPagina({
   path: '/privacidade',
 });
 
-const ATUALIZADA_EM = '17 de novembro de 2026';
+const ATUALIZADA_EM = '14 de dezembro de 2026';
 
 const secoes = [
   {
     titulo: 'Quem é o responsável pelos dados',
     texto: [
-      `${NOME_CLINICA}, com atendimento em ${UNIDADES.map((u) => u.linha).join(' e em ')}. Contato para assuntos de privacidade: ${EMAIL} ou WhatsApp ${TELEFONE_EXIBICAO}.`,
+      `${NOME_CLINICA}, com atendimento em ${UNIDADES.map((u) => u.linha).join(' e em ')}. Contato para assuntos de privacidade: WhatsApp ${TELEFONE_EXIBICAO}.`,
     ],
   },
   {

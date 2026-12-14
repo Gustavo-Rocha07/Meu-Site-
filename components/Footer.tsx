@@ -1,12 +1,11 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { Clock, Instagram, Mail, MapPin, Phone } from 'lucide-react';
+import { Clock, Instagram, MapPin, Phone } from 'lucide-react';
 import WhatsAppIcon from './WhatsAppIcon';
 import { tratamentos } from '@/content/tratamentos';
 import {
   CIDADES_ATENDIDAS,
   CRO,
-  EMAIL,
   HORARIO,
   INSTAGRAM,
   NOME_CLINICA,
@@ -131,15 +130,6 @@ export default function Footer() {
                   >
                     <Phone size={15} className="mt-0.5 shrink-0" aria-hidden="true" />
                     {TELEFONE_EXIBICAO}
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href={`mailto:${EMAIL}`}
-                    className="flex items-start gap-3 break-all py-1 transition-colors hover:text-gold"
-                  >
-                    <Mail size={15} className="mt-0.5 shrink-0" aria-hidden="true" />
-                    {EMAIL}
                   </a>
                 </li>
                 <li className="flex items-start gap-3">

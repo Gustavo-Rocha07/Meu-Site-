@@ -12,7 +12,6 @@ export const NOME_CLINICA = 'Dra. Michele Herreira — Odontologia';
 
 export const TELEFONE = '+5511986775000';
 export const TELEFONE_EXIBICAO = '(11) 98677-5000';
-export const EMAIL = 'drmichele@gmail.com';
 export const HORARIO = 'Segunda a sexta, 9h às 20h';
 export const CRO = 'CRO-SP 71275';
 
